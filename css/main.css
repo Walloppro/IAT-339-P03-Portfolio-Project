@@ -258,6 +258,20 @@ input[type="submit"]:hover, input[type="submit"]:focus, input[type="reset"]:hove
 .bg-offWhite{
   background-color: var(--brand-offWhite);
 }
+.bio-card-mockup{
+  margin-top: 1.7rem;
+  border: 1px solid var(--brand-offGrey);
+  padding: 1rem;
+  background-color: var(--brand-offWhite);
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 240, 0.08);
+}
+
+.bio-card-mockup h2{
+  color: var(--brand-green);
+  margin-top: 0;
+  font-size: 2rem;
+}
 
 .card-mockup{
   border: 1px solid var(--brand-offGrey);
@@ -275,6 +289,7 @@ input[type="submit"]:hover, input[type="submit"]:focus, input[type="reset"]:hove
 
 .card-mockup h3{
   margin-top: -0.25rem;
+  color: var(--brand-green);
 }
 
 .page-container {
@@ -285,7 +300,7 @@ input[type="submit"]:hover, input[type="submit"]:focus, input[type="reset"]:hove
 
 .header-container {
   position: sticky;
-  top: 0;
+  top: -3.5rem;
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 1rem;
@@ -318,6 +333,33 @@ input[type="submit"]:hover, input[type="submit"]:focus, input[type="reset"]:hove
   border: 1px solid var(--brand-grey);
 }
 
+.split-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 0rem;
+  padding-bottom: 1rem;
+  align-items: flex-start;
+  border-bottom: 4px solid var(--brand-green);
+}
+
+.half-width {
+  flex: 1 1 calc(50% - 1rem);
+  min-width: 280px;
+}
+
+.image img {
+  width: auto;
+  max-width: 85%;
+  height: fit-content;
+  margin-left: auto;
+  margin-right: 0;
+  display: block;
+  padding: 1.75rem;
+  padding-bottom: 0rem;
+}
+
 .container .block{
   height: auto;
   color:white;
@@ -327,7 +369,7 @@ input[type="submit"]:hover, input[type="submit"]:focus, input[type="reset"]:hove
   max-width: 120%;   
   background-color: var(--brand-lightblue);   
   margin: -2rem;
-  margin-top: 0rem;
+  margin-top: -3.5rem;
   padding: 1.5rem 2rem; 
   box-sizing: border-box;
 }
@@ -367,11 +409,18 @@ footer{
     margin-bottom: 0.25rem;
   }
   .title-card-image {
-        max-width: 100%;
-        height: auto;
+    max-width: 100%;
+    height: auto;
   }
   .container{
     padding-left: 1rem;
     margin-right: 0rem;
+  }
+  .card-mockup{
+    width: 100%;
+    height: auto;
+  }
+  h1{
+    font-size: 2rem;  
   }
 } 

@@ -1,277 +1,220 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>P03 - Portfolio Project</title>
-    <link href="css/main.css" rel="stylesheet">
-  </head>
-
-  <body>
-    <h1>P03 - Portfolio Project, </h1>
-    <p>My custom style guide for portfolio project</p>
-    <nav>
-        <p>
-          <a class="button-nav" href="Index.html">Style Guide</a>
-          <a class="button-nav" href="websitetemplate.html">Website Template</a>
-        </p>
-    </nav>
-
-    <section id="Navigation-link">
-        <section class="element">
-          <h3>Navigation Link</h3>
-          <h4>CSS selector:</h4>
-          <p>.button-nav</p>
-
-          <h4>Sample code:</h4>
-          <pre><code>&lt;a href="#" class="button-nav"&gt;Default Button&lt;/a&gt;</code></pre>
-
-          <h4>Rendered element:</h4>
-          <a class="button-nav" href="#">Default Button</a>
-          <br>
-        </section>
-      </section> 
-      
-      <form>
-      <section id="Submit/Reset-Buttons">
-        <section class="element">
-          <h3>Submit/Reset Buttons</h3>
-          <input type="submit">
-          <input type="reset">
-          <h4>Sample Code:</h4>
-  <pre><code>  &lt;input type="submit"&gt;
-  &lt;input type="reset"&gt;</code></pre>
-        </section>
-      </section>
-
-      <section class="element">
-        <h3>Text Input Field with Label</h3>
-        <fieldset class = "text-input-field">
-            <label for="form-field">Name</label>
-            <input type="text" id="form-field" name="form-field" placeholder="Bob">
-        </fieldset>
-        <h4>Sample Code:</h4>
-  <pre><code>  &lt;label for="form-field"&gt;Name&lt;/label&gt;
-  &lt;input type="text" id="form-field" name="form-field" placeholder="Bob"&gt;</code></pre>
-      </section>
-
-      <section class="element">
-        <h3>Radio Button with Label</h3>
-        <p>Gender:</p>
-        <label for="Male">Male</label>
-        <input type="radio" name="Gender" value="Male">
-        <label for="Female">Female</label>
-        <input type="radio" name="Gender" value="Female">
-        <label for="Other">Other</label>
-        <input type="radio" name="Gender" value="Other">
-        <h4>Sample Code:</h4>
-  <pre><code>  &lt;p&gt;Gender:&lt;/p&gt;
-  &lt;label for="Male"&gt;Male&lt;/label&gt;
-  &lt;input type="radio" name="Gender" value="Male"&gt;
-  &lt;label for="Female "&gt;Female&lt;/label&gt;
-  &lt;input type="radio" name="Gender" value="Female"&gt;
-  &lt;label for="Other"&gt;Other&lt;/label&gt; 
-  &lt;input type="radio" name="Gender" value="Other"&gt;</code></pre>
-      </section>
-      </form>
-
-      <section class="element">
-        <h3>Image as a Link</h3>
-          <a href="https://www.istockphoto.com/photo/happy-senior-man-giving-thumb-up-gm153696622-14971688" target="_blank"><img src ="img/ThumbsUpStockIMG.jpg" class ="small-link-image" alt="old man giving a thumbs up"></a>
-        <h4>Sample Code:</h4>
-  <pre><code>&lt;a href="https://www.istockphoto.com/photo/happy-senior-man-giving-thumb-up-gm153696622-14971688" target="_blank"&gt;&lt;img src ="img/ThumbsUpStockIMG.jpg" class ="small-link-image" alt="old man giving a thumbs up"&gt;&lt;/a&gt;</code></pre>
-        </pre>
-      </section>
-
-
-    </section>
-
-    <section id="text_elements">
-      <h2>Text Elements</h2>
-
-      <section class="element">
-        <h3>Headings</h3>
-        <h1>Heading 1</h1>
-        <h2>Heading 2</h2>
-        <h3>Heading 3</h3>
-        <h4>Heading 4</h4>
-      </section>
-
-      <section class="element">
-        <h3>Paragraphs</h3>
-        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae 
-          pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. 
-          Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus 
-          bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit 
-          semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.</p>
-      </section>
-
-      <section class="element">
-        <h3>Numbered Lists</h3>
-        <ol>
-          <li>Item #1</li>
-          <li>Item #2</li>
-          <li>Item #3</li>
-        </ol>
-        <h4>Sample Code:</h4>
-  <pre><code>  &lt;ol&gt;
-  &lt;li&gt;Item #1&lt;/li&gt;
-  &lt;li&gt;Item #2&lt;/li&gt;
-  &lt;li&gt;Item #3&lt;/li&gt;
-  &lt;/ol&gt;</code></pre>
-      </section>
-
-    </section>
- 
-    <section id="combined_elements">
-      <h2>Combined Elements</h2>
-
-      <section class="element">
-        <h3>Colors</h3>
-        <div class="swatch-container">
-          <div class="swatch">
-            <div class="swatch-box bg-lightblue"></div>
-            <p><strong>Light Blue</strong></p>
-          </div>
-          <div class="swatch">
-            <div class="swatch-box bg-blue"></div>
-            <p><strong>Blue</strong></p>
-          </div>
-          <div class="swatch">
-            <div class="swatch-box bg-green"></div>
-            <p><strong>Green</strong></p>
-          </div>
-          <div class="swatch">
-            <div class="swatch-box bg-offGreen"></div>
-            <p><strong>Off-Green</strong></p>
-          </div>
-          <div class="swatch">
-            <div class="swatch-box bg-red"></div>
-            <p><strong>Red</strong></p>
-          </div>
-          <div class="swatch">
-            <div class="swatch-box bg-offRed"></div>
-            <p><strong>Off-Red</strong></p>
-          </div>
-          <div class="swatch">
-            <div class="swatch-box bg-grey"></div>
-            <p><strong>Grey</strong></p>
-          </div>
-          <div class="swatch">
-            <div class="swatch-box bg-offGrey"></div>
-            <p><strong>Off-Grey</strong></p>
-          </div>
-          <div class="swatch">
-            <div class="swatch-box bg-offWhite"></div>
-            <p><strong>Off-White</strong></p>
-          </div>
-        </div>
-      </section>
-
-      <section class="element">
-        <h3>Main Navigation</h3>
-        <nav>
-          <a class="button-nav" href="">Home Page</a>
-          <a class="button-nav" href="">About Me</a>
-          <a class="button-nav" href="">Products</a>
-          <a class="button-nav" href="">Updates</a>
-          <a class="button-nav" href="">Contacts</a>
-        </nav>
-        <h4>Sample Code:</h4>
-  <pre><code>  &lt;nav&gt;
-  &lt;a class="button-nav" href=""&gt;Home Page&lt;/a&gt;
-  &lt;a class="button-nav" href=""&gt;About Me&lt;/a&gt;
-  &lt;a class="button-nav" href=""&gt;Products&lt;/a&gt;
-  &lt;a class="button-nav" href=""&gt;Updates&lt;/a&gt;
-  &lt;a class="button-nav" href=""&gt;Contacts&lt;/a&gt;
-  &lt;/nav&gt;</code></pre>
-
-      </section>
-
-      <section class="element">
-        <h3>Payment Form</h3>
-        <form>
-          <fieldset class = "text-input-field">
-            <div>
-            <label for="Payment-Method">Payment Method:</label>
-            <select id="Payment-Method" name="Payment-Method">
-              <option value="Visa">Visa</option>
-              <option value="MasterCard">MasterCard</option>
-              <option value="American-Express">American Express</option>
-            </select>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>P03 - Portfolio Project</title>
+        <link href="css/main.css" rel="stylesheet">
+    </head>
+    <body>
+        <header class="header-container">
+            <div class="container">
+                <div class="block Title_Card"> 
+                    <h1 style="border-bottom: 4px solid var(--brand-green)">P03 - Portfolio Project</h1>
+                        <nav>
+                            <a class="button-nav" href="#Bio">Bio</a>
+                            <a class="button-nav" href="#Process_Analysis">Process Analysis</a>
+                            <a class="button-nav" href="#Contacts">Contacts</a>
+                        </nav>
+                </div>
             </div>
-            <br>
-            <div>
-            <label for="Cardholder-Name">Cardholder Name:</label>
-            <input type="text" id="Cardholder-Name" name="Cardholder-Name" placeholder="John Smith">
-            </div>
-            <br>
-            <div>
-            <label for="card-number">Card Number:</label>
-            <input type="text" id="card-number" name="card-number" placeholder="1234 5678 9012 3456">
-            </div>
-            <br>
-            <div>
-            <label for="expiry-date">Expiry Date:</label>
-            <input type="month" id="expiry-date" name="expiry-date" placeholder="MM/YY">
-            </div>
-            <br>
-            <div>
-            <label for="cvv">CVV:</label>
-            <input type="text" id="cvv" name="cvv" placeholder="123">
-            </div>
-            <br>
-            <input type="submit" value="Submit Payment">
-          </fieldset>
-        </form>
-        <h4>Sample Code:</h4>
-  <pre><code>  &lt;form&gt;
-  &lt;fieldset class = "text-input-field"&gt;
-  &lt;div&gt;
-  &lt;label for="Payment-Method"&gt;Payment Method:&lt;/label&gt;
-  &lt;select id="Payment-Method" name="Payment-Method"&gt;
-  &lt;option value="Visa"&gt;Visa&lt;/option&gt;
-  &lt;option value="MasterCard"&gt;MasterCard&lt;/option&gt;
-  &lt;option value="American-Express"&gt;American Express&lt;/option&gt;
-  &lt;/select&gt;
-  &lt;/div&gt;
-  &lt;div&gt;
-  &lt;label for="Cardholder-Name"&gt;Cardholder Name:&lt;/label&gt;
-  &lt;input type="text" id="Cardholder-Name" name="Cardholder-Name" placeholder="John Smith"&gt;
-  &lt;/div&gt;
-  &lt;div&gt;
-  &lt;label for="card-number"&gt;Card Number:&lt;/label&gt;
-  &lt;input type="text" id="card-number" name="card-number" placeholder="1234 5678 9012 3456"&gt;
-  &lt;/div&gt;
-  &lt;div&gt;
-  &lt;label for="expiry-date"&gt;Expiry Date:&lt;/label&gt;
-  &lt;input type="month" id="expiry-date" name="expiry-date" placeholder="MM/YY"&gt;
-  &lt;/div&gt;
-  &lt;div&gt;
-  &lt;label for="cvv"&gt;CVV:&lt;/label&gt;
-  &lt;input type="text" id="cvv" name="cvv" placeholder="123"&gt;
-  &lt;/div&gt;
-  &lt;input type="submit" value="Submit Payment"&gt;
-  &lt;/fieldset&gt;
-  &lt;/form&gt;</code></pre>
-      </section>
+        </header>
 
-      <section class="element">
-        <h3>Checkout Cart</h3>
-        <p>Item 1: T-Shirt - $20.00</p>
-        <p>Item 2: Jeans - $50.00</p>
-        <p>Total: $70.00</p>
-        <a class="button-nav" href="">Proceed to Payment</a>
-        <h4>Sample Code:</h4>
-  <pre><code>  &lt;p&gt;Item 1: T-Shirt - $20.00&lt;/p&gt;
-  &lt;p&gt;Item 2: Jeans - $50.00&lt;/p&gt;
-  &lt;p&gt;Total: $70.00&lt;/p&gt;
-  &lt;a class="button-nav" href=""&gt;Proceed to Payment&lt;/a&gt;</code></pre>
-    </section>
+        <main class="page-container">
+            <br>
+            <section id ="Bio" class="split-row">
+                <div class="half-width bio-card-mockup">
+                    <h2>Bio</h2>
+                    <p>
+                        My name is Travis Chun, I am a 3rd year student at Simon Fraser University, studying in the School of Interactive Arts and Technology or SIAT for short.
+                        My skills most relevant to working at a game studio are building and managing circuits and circuitry, dealing with microcontrollers and Arduinos, world building,  
+                        , Instrumental music design with high proficiency in pianos, trumpets, euphoniums and guitars, game development in Unity, coding skills in the languages of Java, Python, C++, JavaScript, HTML, and CSS.
+                        <br></br>
+                        Playing and creating games are my biggest passions as they were important in my early years to regards to socializing and learning interactions between
+                        and games. This has culminated to what i believe to be my most prominent stand out skills being my sense of User first game interactions, alongside the social
+                        interactions generated between players and other online communities such as Youtube
+                    </p>
+                </div>
 
-    <footer>
-        <p><small>&copy; Travis Chun | <a href="index.html">Style Guide</a></small></p>
-    </footer>
+                <div class="half-width image">
+                    <img src="img/selfie.jpg">
+                </div>
+            </section>
 
-  </body>
+            <section id="Process_Analysis" style="border-bottom: 4px solid var(--brand-green)">
+                <div>
+                    <h2>Process Analysis</h2>
+                        <p>
+                            The projects I will be showcasing in this section were made during my game design / development classes at SFU,
+                            with both projects being made a group of 4 people, during both these projects we had delegated roles. For these projects,
+                            I had the role of lead programmer, but I also contributed to overall creative direction. 
+                        </p>
+                </div>
+                <h4>Project 1: Demon Island</h4>
+                    <div>
+                        <p>
+                        Demon island is the remaking of a Minecraft adventure map named Argon Chalice that was created by Scott Inglis in 2012.
+                        Our recreation of this adventure map spanned 4 weeks, and for the creation of this game I had played the role of 
+                        lead programmer, taking care of the player interactions, monster interactions and AI, and the world physics. Demon Island
+                        is a 2D platformer where the goal of the player is to escape from their vacation island that has been taken over by a demonic infestation.
+                        The primary mechanics of our game are the stealthing and aggressing mechanics, where the player has the option at the start
+                        of the game to progress either stealthily or aggresively, as each option has different options the player is incentivised to try each
+                        style at least once. For the stealth style the player has access to blowdarts such as sleep darts, or paralysis darts, and hiding mechanics.
+                        For the aggressive style the user has access to molotov cocktails a flamethrower and a gun. Using either style the player must progress through
+                        the island and either stop the demon infestation by releasing their hostage or by killing the greater demon. We had no target demographic in
+                        terms of gender, but since we have an aggressive style of play it appeals more to the male audience, but this can also be said for the stealth
+                        style and evasion tactics which appealed to more gender diverse audiences, and using tropical islands as backgrounds the game was created with
+                        a more humoous tone rather than a serious one. Our goal in terms of creating a game for the player was to make a fun, hilarous, and laid back game where players
+                        can play to relax without a worry about winning or losing, but in terms of project creation we had to learn to work with unity, their engines, packages, modules,
+                        screen transitions, and the loading and unloading of characters.
+                        </p>
+                    </div>
+                <section class="split-row" style="border-bottom: 0px;">
+                    <div class="half-width" style="margin-top: 0;">
+                        <p>
+                            During the first week of development, we had to analyse the original adventure map, what was wrong with it according to game theory and design principles,
+                            doing this we had come up with the first overview map and the activities of what the player can do, such as either going left for the aggresive approach,
+                            or the right side for the stealth approach, where both sides eventually get to a plane and find out that there is magic restricting them from leaving, so the
+                            player has to continue progressing to get off the island. Where the left side leads to a boss fight, and the right side leads to the player stealthing past to
+                            release hostages from the demons rituals.
+                            <br></br>
+                            For the second week we started ideating and prototyping the player character, the weapons, and stealth gadgets used throughout the game,
+                            as well as starting to create the ground and platforms for the player to move around on.
+                        </p>
+                        <img src="img/RunLoop.png" style="max-width: 100%; height: auto;">
+                    </div>
+                    <div class="half-width image">
+                        <img src="img/Wk1OverviewMap.png" style="padding-top: 0;">
+                    </div>
+                </section>
+                <section class="split-row" style="border-bottom: 0;">
+                    <div class="half-width">
+                        <p>
+                            For week three we had started to implement the enemy AI and interactions, 
+                            as well as the player interactions with the world, such as picking up weapons, 
+                            using weapons, and the stealth mechanics of hiding and using blowdarts.
+                        </p>
+                        <img src="img/Flamethrower.png" style="max-width: 100%; height: auto;">
+                        <p>
+                            For the final week we had to implement the final boss fight, and the final stealthing section, as well as the screen transitions for our cutscenes and the different endings.
+                        </p>
+                    </div>
+                    <div class="half-width image" style="padding-top: 0;">
+                        <img src="img/EnemyAtk.png" style="max-width: 100%; height: auto;">
+                        <img src="img/EnemySleep.png" style="max-width: 100%; height: auto;">
+                    </div>
+                </section>
+                    <div>
+                        <p>
+                            The main challenges we had during the creation of this game was learning of a completely new game engine as well as the different coding language that was used in it,
+                            as up to this point I had only used Java and Python, but for this project we had to use C# which was a completely new language to me, and 
+                            learning the different syntax and structure of the language was a challenge, but I was able to mostly learn how to navigate it through the in class tutorials. 
+                            Another challenge we had was learning how to use the different packages and modules in unity, 
+                            such as the 2D platformer package, and the Cinemachine package for our cutscenes, as well as learning how to use the different physics and interactions 
+                            in unity such as the rigidbody physics and colliders, to solve this issue I just watched youtube videos on this as.
+                        </p>
+                        <p>
+                            Some reflections from this project are that I really learned alot about unity, the different packages available to the developers,
+                            incredibly powerful rigidbody physics and colliders, and the different ways to create interactions between the player and the world, 
+                            as well as the different ways to create enemy AI and interactions. Some things that went really well were the player receptions to the game,
+                            as when we had the play test in class, many of our classmates said they found the game to really be an enjoyable laid back experience.
+                            Some things that I believe that could be improved were the different player interactions with the world, as we had some really cool and amazing
+                            ideas for how the player character would interact with the world, but due to our time crunch we really struggled to implement all of them on time,
+                            and to the quality we want them to be, so we had to remove some of our ideas from the final project.
+                        </p>
+                    </div>
+                <h4>Project 2: Solar Conquest</h4>
+                    <div>
+                        <p>
+                            Solar Conquest is a 4 player space themed board game where players have to compete against each other to build and conquer the galaxy, 
+                            they do this by building up their economy, building up their military, and then using their military to conquer planets and other players. 
+                            The game is played on a grid, where players can move their ships around and attack other players, as well as build up their economy by extracting resources from planets
+                            and trading between each other for resources. 
+                            The game is won only by either conquering all other players' planets on the board. During the creation of this game I was the lead mechanics designer,
+                            where my main role was to create the different mechanics between players and each other, players and the environment, and players with the economies.
+                            This project spanned 3 weeks and was built physically with cardboard, paper, and other materials, and the game was play tested with physical pieces on a board,
+                            and the different mechanics were tested through play testing during lab times and then iterated upon based on feedback. The main target audience
+                            for this game are teens and adults as younger players may struggle with the level of strategy required to play this game. 
+                            My group's goal when creating this game was to make an engaging strategy game where players had to compete, outsmart and betray each other
+                            to become the ruler of the galaxy.
+                        </p>
+                    </div>
+                <section class="split-row" style="border-bottom: 0; padding-bottom: 0;">
+                    <div class="half-width">
+                        <p>
+                            During the first week of development, we had planned out all the major mechanics of the game, such as the economy, 
+                            the combat, the movement, and the different interactions between players and the environment, as well as creating a rough
+                            prototype of the board on figma. The pieces and mechanics we did create during this first week were the accelerators,
+                            where when placed on a planet it would increase its production of resources, incentivising players to trade for more resources,
+                            or fight for the planets with them on it. The second piece and mechanic created were the different types of ships,
+                            such as the battle ships, combat ships, and the resource ships, where each ship had different properties that encouraged different interations with the environment.
+                        </p>
+                        <img src="img/Storyboard.png" style="max-width: 100%; height: auto;">
+                    </div>
+                    <div class="half-width image">
+                        <img src="img/SCBoard.png" style="max-height: 100%; width: auto;padding-top: 0;">
+                        <img src="img/SCResources.png" style="max-width: 100%; height: auto; padding-top: 2rem;">
+                    </div>
+                </section>
+                <section class="split-row" style="border-bottom: 0;">
+                    <div class="half-width">
+                        <p>
+                            For the second and third weeks I had created the rest of the different player with environment interactions, such as the different combat mechanics, 
+                            the different movement mechanics, and the different economic mechanics, such as trading and resource extraction. 
+                            Alongside this we had finalized the design of the pieces and the board, we had moved over to tabletop simulator rather than a physical
+                            board because it was much easier and faster to create all the necessary pieces to play test the game.
+                        </p>
+                        <img src="img/Ships.png" style="max-width: 100%; height: auto; padding-top: 0;">
+                    </div>
+                    <div class="half-width image" style="padding-top: 0;">
+                        <img src="img/Board.png" style="max-width: 100%; height: auto; padding-top: 1rem;">
+                    </div>
+                </section>
+                    <p>
+                        The main challenges that we had encountered during the creation of this game was during
+                        the switchover from physical to a digital board, as we had to completely learn how to use tabletop simulator,
+                        learn to create 3d models within their game engine, and learn how to import our existing pictures from our figma onto 
+                        faces of the card models in tabletop simulator. Lucky enough the TA for that class was incredibly knowledgeable about
+                        tabletop simulator and was able to teach us all these things during the Lab times as well as office hours.
+                        <br></br>
+                        To reflect on what went well during the creation of this game, I think we really learned the limits of player creativty, and how to manage player interactions,
+                        as many times players did things that we completely did not expect. I think some things that we could have improved on if we had another month or so,
+                        would be to properly test and balance the game, as the acquisition of resources was too slow for the pace of the game, and the players got bored waiting to accumulate
+                        enough resources to act at the beginning of the game.
+                    </p>
+            </section>
+            
+            <section id="Contacts">
+                <h2>My Contacts</h2>
+                <p>Here are my available options of contact below</p>
+                <div class="product-grid">
+                    <div class="card-mockup">
+                        <h3>Primary Contact</h3>
+                        <p><strong>Tel:</strong> (778) 522 2518</p>
+                        <p><strong>Fax:</strong> None</p>
+                        <p><strong>Toll:</strong> None</p>
+                        <p><strong>Email:</strong> travispro456@gmail.com</p>
+                    </div>
+                    <div class="card-mockup">
+                        <h3>Instagram</h3>
+                        <p><strong>Username:</strong> Rebound_god456</p>
+                        <p><strong>Followers:</strong> 379</p>
+                        <p><strong>Description:</strong> Vlogging, Gameplay, Orchestral Music</p>
+                        <p><strong>Email:</strong> travispro456@gmail.com</p>
+                    </div>
+                    <div class="card-mockup">
+                        <h3>Discord</h3>
+                        <p><strong>Username:</strong> Walloppro</p>
+                        <p><strong>Description:</strong> Community Engagement</p>
+                        <p><strong>Discord link:</strong> https://discord.gg/aAS41hbs</p>
+                        <p><strong>Email:</strong> travispro456@gmail.com</p>
+                    </div>
+                </div>
+            </section>
+            <footer>
+                <p><small>&copy; Travis Chun | <a href="styleguide.html">Style Guide</a> | <a href="styleguide.html#citations">Citations</a></small></p>
+            </footer>
+
+        </main>
+    </body>
 </html>
